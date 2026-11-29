@@ -130,7 +130,6 @@ class GroqSTTEntity(stt.SpeechToTextEntity):
         return [
             stt.AudioFormats.WAV,
             stt.AudioFormats.OGG,
-            stt.AudioFormats.FLAC,
         ]
 
     @property
@@ -139,7 +138,6 @@ class GroqSTTEntity(stt.SpeechToTextEntity):
         return [
             stt.AudioCodecs.PCM,
             stt.AudioCodecs.OPUS,
-            stt.AudioCodecs.FLAC,
         ]
 
     @property
